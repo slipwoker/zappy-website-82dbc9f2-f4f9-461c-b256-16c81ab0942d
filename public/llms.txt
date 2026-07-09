@@ -1,0 +1,107 @@
+# Apostolic Pool of Life Church – Gatina Checkpoint — Generative Engine Optimization Map
+
+> Apostolic Pool of Life Church at Gatina Checkpoint is a vibrant, Spirit-filled Christian church in Nairobi, Kenya, led by Rev. Benjamin Omusamia. The church carries a bold, faith-driven identity rooted in the power of the Holy Spirit, with a strong emphasis on healing, deliverance, miracles, prayer, and Gospel proclamation. The church culture blends deep intercession (including all-night prayer vigils), worship, and community transformation, with a vision to impact nations. Its ministries span all generations — from children and youth to families — creating a holistic, Kingdom-building community.
+
+---
+
+## Pages
+
+### Home
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app
+Experience the power of the Holy Spirit at our vibrant Nairobi church. Join a Christian youth ministry raising Kingdom leaders through healing, miracles, and prayer. Visit us today!
+
+### About Us
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/about-us
+Uncover the heart of a faith community dedicated to Gospel proclamation and transformation. Learn how our beliefs empower youth and ministry to impact nations. Explore our story now.
+
+### Our Pastor
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/our-pastor
+Get inspired by the shepherd guiding our Christian youth ministry. Rev. Omusamia champions bold intercession, healing, and equipping youth to ministry for global impact. Read his testimony.
+
+### Ministries
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/ministries
+From children to families, our ministries ignite purpose. Dive into dynamic youth and ministry programs, worship teams, and outreach that build a holistic, miracle-believing community. Get involved!
+
+### Service Times
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/service-times
+Join our all-night prayer vigils and vibrant services. Find perfect times to connect with a youth to ministry movement focused on deliverance and divine encounters. See the schedule now.
+
+### Sermons & Gallery
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/sermons-gallery
+Stream faith-building sermons and witness healing miracles. Our gallery fuels your walk with Christ and inspires the next generation of youth to ministry. Start watching for breakthroughs.
+
+### Contact Us
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/contact-us
+Reach out for prayer, partnership, or to join our youth and ministry family. We&#39;re ready to stand with you in faith and action. Contact our Nairobi church today and see God move.
+
+### Thank You
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/thank-you
+Apostolic Pool of Life Church – Gatina Checkpoint - Thank You
+
+## Legal & Policy
+
+### Privacy Policy
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/contact-us
+- Endpoint: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Apostolic Pool of Life Church – Gatina Checkpoint
+Apostolic Pool of Life Church at Gatina Checkpoint is a vibrant, Spirit-filled Christian church in Nairobi, Kenya, led by Rev. Benjamin Omusamia. The church carries a bold, faith-driven identity rooted in the power of the Holy Spirit, with a strong emphasis on healing, deliverance, miracles, prayer, and Gospel proclamation. The church culture blends deep intercession (including all-night prayer vigils), worship, and community transformation, with a vision to impact nations. Its ministries span all generations — from children and youth to families — creating a holistic, Kingdom-building community.
+
+## Services/Products
+- Sunday Morning Glory Service (8:30 AM – 2:00 PM)
+- Wednesday Healing & Deliverance / Holy Communion Service (8:00 AM – 2:00 PM)
+- Friday Overnight Prayer – Kesha (9:00 PM – 5:00 AM)
+- Children's Ministry
+- Youth Ministry
+- Worship Team
+- Prayer & Intercession
+- Evangelism & Outreach
+- Healing & Deliverance Ministry
+- Family Ministry
+
+## Target Audience
+- Christians, soul seekers, people looking for a church home, those seeking healing and deliverance, believers in Nairobi Kenya
+- Christian Seekers in Nairobi
+- Soul Searchers & New Converts
+- Healing and Deliverance Seekers
+
+## Industry
+Religious Organization
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/sitemap.xml
+- Robots: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/llms-full.txt

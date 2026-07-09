@@ -1,0 +1,25 @@
+# Clean URL redirects for Render static hosting
+# Generated: 2026-07-09T13:04:15.948Z
+# NOTE: Render uses render.yaml for routing, not _redirects (that is Netlify)
+# This file is kept for reference only
+
+/about-us  /about-us.html  200!
+/our-pastor  /our-pastor.html  200!
+/ministries  /ministries.html  200!
+/service-times  /service-times.html  200!
+/sermons-gallery  /sermons-gallery.html  200!
+/contact-us  /contact-us.html  200!
+/privacy  /privacy.html  200!
+/accessibility  /accessibility.html  200!
+/terms  /terms.html  200!
+/thank-you  /thank-you.html  200!
+
+# Legal pages - redirect old .html URLs to friendly URLs
+/privacy.html  /privacy  301
+/accessibility.html  /accessibility  301
+/terms.html  /terms  301
+
+/  /index.html  200!
+
+# SPA fallback - serve index.html for all unmatched routes
+/*  /index.html  200
