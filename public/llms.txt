@@ -7,49 +7,49 @@
 ## Pages
 
 ### Home
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app
+https://example.com
 Experience the power of the Holy Spirit at our vibrant Nairobi church. Join a Christian youth ministry raising Kingdom leaders through healing, miracles, and prayer. Visit us today!
 
 ### About Us
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/about-us
+https://example.com/about-us
 Uncover the heart of a faith community dedicated to Gospel proclamation and transformation. Learn how our beliefs empower youth and ministry to impact nations. Explore our story now.
 
 ### Our Pastor
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/our-pastor
+https://example.com/our-pastor
 Get inspired by the shepherd guiding our Christian youth ministry. Rev. Omusamia champions bold intercession, healing, and equipping youth to ministry for global impact. Read his testimony.
 
 ### Ministries
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/ministries
+https://example.com/ministries
 From children to families, our ministries ignite purpose. Dive into dynamic youth and ministry programs, worship teams, and outreach that build a holistic, miracle-believing community. Get involved!
 
 ### Service Times
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/service-times
+https://example.com/service-times
 Join our all-night prayer vigils and vibrant services. Find perfect times to connect with a youth to ministry movement focused on deliverance and divine encounters. See the schedule now.
 
 ### Sermons & Gallery
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/sermons-gallery
+https://example.com/sermons-gallery
 Stream faith-building sermons and witness healing miracles. Our gallery fuels your walk with Christ and inspires the next generation of youth to ministry. Start watching for breakthroughs.
 
 ### Contact Us
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/contact-us
+https://example.com/contact-us
 Reach out for prayer, partnership, or to join our youth and ministry family. We&#39;re ready to stand with you in faith and action. Contact our Nairobi church today and see God move.
 
 ### Thank You
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/thank-you
+https://example.com/thank-you
 Apostolic Pool of Life Church – Gatina Checkpoint - Thank You
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -59,8 +59,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/contact-us
-- Endpoint: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact-us
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -102,6 +102,6 @@ Religious Organization
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/sitemap.xml
-- Robots: https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://apostolic-pool-of-life-church-gatina-checkpoint-82dbc9f2.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
